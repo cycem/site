@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="icon" href="images/logo.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header__inner">
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/logo.png" alt="е-боб logo" class="logo__image">
+            </a>
+        </div>
+
+        <nav class="nav">
+            <a href="index.html" class="nav__link">Главная</a>
+            <a href="catalog.html" class="nav__link">Каталог</a>
+            <a href="about.html" class="nav__link">О компании</a>
+        </nav>
+    </div>
+</header>  
+
+<h1 class="page-title">
+    Вас приветствует магазин компьютеров
+</h1>
+
+<p class="main-text">У нас вы можете найти комплектующие и готовые сборки под разный бюджет и задачи по приятным ценам! </p>
+<h2 class="section-title">
+    Скидки дня
+</h2>
+
+<div class="slider">
+    <a href="pc-mid.html" class="slider__slide slider__slide--active">
+        <img src="images/pc2.png" alt="Средний ПК" class="slider__image">
+        <div class="slider__info">
+            <div class="slider__product-name">Средний ПК</div>
+            <div class="price">
+                <div class="price--old">200 000₽</div>
+                <div class="price--new">175 000₽</div>
+            </div>
+        </div>
+    </a>
+
+       <a href="gpu-5060.html" class="slider__slide">
+        <img src="images/5060.png" alt="GeForce RTX 4090" class="slider__image">
+        <div class="slider__info">
+            <div class="slider__product-name">NVIDIA RTX 5060</div>
+            <div class="price">
+                <div class="price--old">37 000₽</div>
+                <div class="price--new">32 670₽</div>
+            </div>
+        </div>
+    </a>
+
+    <a href="cpu-7800x3d.html" class="slider__slide">
+        <img src="images/7800x3d.png" alt="Колонка SoundBox" class="slider__image">
+        <div class="slider__info">
+            <div class="slider__product-name">AMD Rezen 7 7800x3d</div>
+            <div class="price">
+                <div class="price--old">40 000₽</div>
+                <div class="price--new">33 440₽</div>
+            </div>
+        </div>
+    </a>
+
+    <button class="slider__button slider__button--prev" onclick="changeSlide(-1)">‹</button>
+    <button class="slider__button slider__button--next" onclick="changeSlide(1)">›</button>
+</div>
+
+<script>
+
+let currentSlide = 0;
+const slides = document.querySelectorAll('.slider__slide');
+
+function changeSlide(direction) {
+    slides[currentSlide].classList.remove('slider__slide--active'); //с текущего слайда уюиарется метка "активный"
+    currentSlide = (currentSlide + direction + slides.length) % slides.length; //
+    slides[currentSlide].classList.add('slider__slide--active');
+}
+</script>
+
+<h1 class="page-title">
+    Популярные категории
+</h1>
+
+<div class="categories-row">
+    <a class="category-card" href="pc.html">Готовые сборки</a>
+    <a class="category-card" href="gpu.html">Видеокарты</a>
+    <a class="category-card" href="cpu.html">Процессоры</a>
+</div>
+
+<hr>
+
+<div class="categories-row">
+    <a class="category-card category-card--wide" href="catalog.html"><h1 class="section-title">Все категории</h1></a>
+</div>
+
+<footer class="footer">
+    <div class="footer__content">
+        <div class="footer__column">
+            <h3 class="section-title">Контакты</h3>
+            <p>Email: info@ebob.ru</p>
+            <p>Телефон: +7 (999) 123-45-67</p>
+        </div>
+
+        <div class="footer__column">
+            <h3 class="section-title">Адрес магазина</h3>
+            <p>г. Вологда ул. Ильюшина 8</p>
+        </div>
+
+        <div class="footer__column">
+            <h3 class="section-title">Время работы</h3>
+            <p>пн-пт: 8:00 - 22:00</p>
+            <p>сб-вс: 9:00 - 21:00</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

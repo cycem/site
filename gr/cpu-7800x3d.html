@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/logo.png">
+    <title>AMD Ryzen 7 7800X3D</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header__inner">
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/logo.png" alt="е-боб logo" class="logo__image">
+            </a>
+        </div>
+        <nav class="nav">
+            <a href="index.html" class="nav__link">Главная</a>
+            <a href="catalog.html" class="nav__link">Каталог</a>
+            <a href="about.html" class="nav__link">О компании</a>
+        </nav>
+    </div>
+</header>
+
+<main class="main-content">
+    <div class="product-card">
+        <div class="product-card__image">
+            <img src="images/7800x3d.png" alt="AMD Ryzen 7 7800X3D">
+        </div>
+        
+        <div class="product-card__content">
+            <h1 class="product-card__title">AMD Ryzen 7 7800X3D</h1>
+            
+            <div class="product-card__prices">
+                <span class="price--old">40 000₽</span>
+                <span class="price--new">33 440 ₽</span>
+            </div>
+            
+            <p class="product-card__description">
+                Флагманский игровой процессор AMD Ryzen 7 7800X3D с революционной технологией 3D V-Cache предлагает непревзойденную 
+                производительность в играх. Благодаря увеличенному кэшу L3 объемом 96 МБ процессор обеспечивает максимальную частоту 
+                кадров и минимальные задержки в самых требовательных играх. Архитектура Zen 4 и техпроцесс 5 нм обеспечивают высокую 
+                энергоэффективность и производительность. Процессор поддерживает память DDR5 и PCI-E 5.0, что делает его идеальным 
+                выбором для сборки высокопроизводительной игровой системы. Базовая частота составляет 4.2 ГГц с возможностью разгона 
+                до 5.0 ГГц в режиме turbo. Совместим с сокетом AM5.
+            </p>
+            
+            <div class="order-info">
+                Для заказа введите номер телефона, мы свяжемся с Вами в течение суток
+            </div>
+            
+            <form class="order-form" action="mailto:artem.82145@gmail.com" method="post" enctype="text/plain">
+                <input type="hidden" name="product" value="AMD Ryzen 7 7800X3D">
+                
+                <div class="order-form__field">
+                    <input type="tel" name="phone" class="order-form__input" 
+                           placeholder="79991234567" required
+                           pattern="[0-9]{11}" title="Введите 11 цифр без пробелов и знаков">
+                </div>
+                
+                <button type="submit" class="product-card__button">Купить</button>
+            </form>
+
+            <div class="form-hint">
+                После нажатия кнопки откроется почтовый клиент для отправки заказа
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="footer__content">
+        <div class="footer__column">
+            <h3 class="section-title">Контакты</h3>
+            <p>Email: info@ebob.ru</p>
+            <p>Телефон: +7 (999) 123-45-67</p>
+        </div>
+        <div class="footer__column">
+            <h3 class="section-title">Адрес магазина</h3>
+            <p>г. Вологда ул. Ильюшина 8</p>
+        </div>
+        <div class="footer__column">
+            <h3 class="section-title">Время работы</h3>
+            <p>пн-пт: 8:00 - 22:00</p>
+            <p>сб-вс: 9:00 - 21:00</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/logo.png">
+    <title>Флагманский ПК</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header__inner">
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/logo.png" alt="е-боб logo" class="logo__image">
+            </a>
+        </div>
+        <nav class="nav">
+            <a href="index.html" class="nav__link">Главная</a>
+            <a href="catalog.html" class="nav__link">Каталог</a>
+            <a href="about.html" class="nav__link">О компании</a>
+        </nav>
+    </div>
+</header>
+
+<main class="main-content">
+    <div class="product-card">
+        <div class="product-card__image">
+            <img src="images/pc3.png" alt="Флагманский ПК">
+        </div>
+        
+        <div class="product-card__content">
+            <h1 class="product-card__title">Флагманский ПК</h1>
+            
+            <div class="product-card__prices">
+                <span class="price--new">250 000 ₽</span>
+            </div>
+            
+            <p class="product-card__description">
+                Максимальная производительность для самых требовательных пользователей. Эта сборка обеспечивает непревзойденный 
+                игровой опыт в 4K разрешении с максимальными настройками графики. Идеально подходит для профессиональных 
+                геймеров, стримеров и создателей контента. Технологии нового поколения гарантируют будущее-proof решение.
+            </p>
+            
+            <div class="components-list">
+                <h3 class="components-title">Комплектующие (нажите на название, что бы перейти к каротчке товара)</h3>
+                <ul class="components-features">
+                    <li class="components-feature">
+                        <a href="cpu-7800x3d.html" class="component-link">Процессор: AMD Ryzen 7 7800X3D</a>
+                    </li>
+                    <li class="components-feature">
+                        <a href="gpu-5070.html" class="component-link">Видеокарта: NVIDIA RTX 5070 12GB</a>
+                    </li>
+                    <li class="components-feature">
+                        <a href="mb-b650.html" class="component-link">Материнская плата: MSI PRO B650-S WIFI</a>
+                    </li>
+                    <li class="components-feature">
+                        <a href="ram-teamgroup.html" class="component-link">ОЗУ: 32GB DDR5 6000MHz</a>
+                    </li>
+                    <li class="components-feature">
+                        <a href="ssd-samsung.html" class="component-link">SSD: 1TB NVMe</a>
+                    </li>
+                    <li class="components-feature">
+                        <a href="hdd-wd.html" class="component-link">HDD: 4TB WD Blue</a>
+                    </li>
+                    <li class="components-feature">
+                        <a href="psu-bequiet.html" class="component-link">Блок питания: be quiet! 750W</a>
+                    </li>
+                    <li class="components-feature">
+                        <a href="case-deepcoolcc560.html" class="component-link">Корпус: DEEPCOOL CC560 MESH V2 WH</a>
+                    </li>
+                </ul>
+            </div>
+        
+            
+            <div class="order-info">
+                Для заказа введите номер телефона, мы свяжемся с Вами в течение суток
+            </div>
+            
+            <form class="order-form" action="mailto:artem.82145@gmail.com" method="post" enctype="text/plain">
+                <input type="hidden" name="product" value="Флагманский ПК">
+                
+                <div class="order-form__field">
+                    <input type="tel" name="phone" class="order-form__input" 
+                           placeholder="79991234567" required
+                           pattern="[0-9]{11}" title="Введите 11 цифр без пробелов и знаков">
+                </div>
+                
+                <button type="submit" class="product-card__button">Купить</button>
+            </form>
+
+            <div class="form-hint">
+                После нажатия кнопки откроется почтовый клиент для отправки заказа
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="footer__content">
+        <div class="footer__column">
+            <h3 class="section-title">Контакты</h3>
+            <p>Email: info@ebob.ru</p>
+            <p>Телефон: +7 (999) 123-45-67</p>
+        </div>
+        <div class="footer__column">
+            <h3 class="section-title">Адрес магазина</h3>
+            <p>г. Вологда ул. Ильюшина 8</p>
+        </div>
+        <div class="footer__column">
+            <h3 class="section-title">Время работы</h3>
+            <p>пн-пт: 8:00 - 22:00</p>
+            <p>сб-вс: 9:00 - 21:00</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

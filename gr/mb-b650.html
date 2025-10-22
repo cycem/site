@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/logo.png">
+    <title>MSI PRO B650-S WIFI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header__inner">
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/logo.png" alt="е-боб logo" class="logo__image">
+            </a>
+        </div>
+        <nav class="nav">
+            <a href="index.html" class="nav__link">Главная</a>
+            <a href="catalog.html" class="nav__link">Каталог</a>
+            <a href="about.html" class="nav__link">О компании</a>
+        </nav>
+    </div>
+</header>
+
+<main class="main-content">
+    <div class="product-card">
+        <div class="product-card__image">
+            <img src="images/b650.png" alt="MSI PRO B650-S WIFI">
+        </div>
+        
+        <div class="product-card__content">
+            <h1 class="product-card__title">MSI PRO B650-S WIFI</h1>
+            
+            <div class="product-card__prices">
+                <span class="price--new">12 900 ₽</span>
+            </div>
+            
+            <p class="product-card__description">
+                Профессиональная материнская плата MSI PRO B650-S WIFI на чипсете AMD B650 поддерживает новейшие процессоры 
+                AMD Ryzen 7000 серии с сокетом AM5. Плата оснащена четырьмя слотами для памяти DDR5 с частотой до 6400 МГц (OC) 
+                и поддержкой технологии AMD EXPO. Встроенный модуль Wi-Fi 6E и 2.5 Gigabit LAN обеспечивают сверхбыстрое сетевое 
+                подключение. Два слота PCI-E 4.0 x16 и три слота M.2 с поддержкой PCI-E 4.0 предоставляют ample возможности 
+                для расширения системы. Усиленная система питания с расширенными теплоотводами гарантирует стабильную работу 
+                даже с самыми требовательными процессорами. На задней панели расположены порты USB 3.2 Gen2x2 Type-C, 
+                DisplayPort 1.4 и HDMI 2.1. Идеальное решение для сборки производительной рабочей станции или игровой системы 
+                на базе процессоров AMD нового поколения.
+            </p>
+            
+            <div class="order-info">
+                Для заказа введите номер телефона, мы свяжемся с Вами в течение суток
+            </div>
+            
+            <form class="order-form" action="mailto:artem.82145@gmail.com" method="post" enctype="text/plain">
+                <input type="hidden" name="product" value="MSI PRO B650-S WIFI">
+                
+                <div class="order-form__field">
+                    <input type="tel" name="phone" class="order-form__input" 
+                           placeholder="79991234567" required
+                           pattern="[0-9]{11}" title="Введите 11 цифр без пробелов и знаков">
+                </div>
+                
+                <button type="submit" class="product-card__button">Купить</button>
+            </form>
+
+            <div class="form-hint">
+                После нажатия кнопки откроется почтовый клиент для отправки заказа
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="footer__content">
+        <div class="footer__column">
+            <h3 class="section-title">Контакты</h3>
+            <p>Email: info@ebob.ru</p>
+            <p>Телефон: +7 (999) 123-45-67</p>
+        </div>
+        <div class="footer__column">
+            <h3 class="section-title">Адрес магазина</h3>
+            <p>г. Вологда ул. Ильюшина 8</p>
+        </div>
+        <div class="footer__column">
+            <h3 class="section-title">Время работы</h3>
+            <p>пн-пт: 8:00 - 22:00</p>
+            <p>сб-вс: 9:00 - 21:00</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

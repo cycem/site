@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/logo.png">
+    <title>Cougar VTE 600W</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header__inner">
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/logo.png" alt="е-боб logo" class="logo__image">
+            </a>
+        </div>
+        <nav class="nav">
+            <a href="index.html" class="nav__link">Главная</a>
+            <a href="catalog.html" class="nav__link">Каталог</a>
+            <a href="about.html" class="nav__link">О компании</a>
+        </nav>
+    </div>
+</header>
+
+<main class="main-content">
+    <div class="product-card">
+        <div class="product-card__image">
+            <img src="images/psu1.png" alt="Cougar VTE 600W">
+        </div>
+        
+        <div class="product-card__content">
+            <h1 class="product-card__title">Cougar VTE 600W</h1>
+            
+            <div class="product-card__prices">
+                <span class="price--new">5 200 ₽</span>
+            </div>
+            
+            <p class="product-card__description">
+                Надежный блок питания Cougar VTE 600W с сертификатом 80 PLUS Bronze предлагает отличное соотношение цены и качества 
+                для сборки игровых систем среднего класса. Номинальная мощность 600 Вт обеспечивает стабильное питание для систем 
+                с одной видеокартой и процессором среднего уровня. Эффективность на уровне 85% при типичной нагрузке гарантирует 
+                минимальные потери энергии и снижение тепловыделения. Блок питания оснащен 120-миллиметровым гидродинамическим 
+                подшипниковым вентилятором, который обеспечивает эффективное охлаждение при минимальном уровне шума. Кабели 
+                достаточной длины для удобного монтажа в корпусах Mid-Tower, включая разъемы 1x CPU 8-pin и 2x PCIe 8-pin 
+                для подключения современных компонентов. Защитные схемы OCP, OVP, UVP, OPP, SCP и OTP обеспечивают безопасность 
+                вашего оборудования. Гарантия от производителя составляет 3 года, что подтверждает высокое качество и надежность 
+                данного блока питания.
+            </p>
+            
+            <div class="order-info">
+                Для заказа введите номер телефона, мы свяжемся с Вами в течение суток
+            </div>
+            
+            <form class="order-form" action="mailto:artem.82145@gmail.com" method="post" enctype="text/plain">
+                <input type="hidden" name="product" value="Cougar VTE 600W">
+                
+                <div class="order-form__field">
+                    <input type="tel" name="phone" class="order-form__input" 
+                           placeholder="79991234567" required
+                           pattern="[0-9]{11}" title="Введите 11 цифр без пробелов и знаков">
+                </div>
+                
+                <button type="submit" class="product-card__button">Купить</button>
+            </form>
+
+            <div class="form-hint">
+                После нажатия кнопки откроется почтовый клиент для отправки заказа
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="footer__content">
+        <div class="footer__column">
+            <h3 class="section-title">Контакты</h3>
+            <p>Email: info@ebob.ru</p>
+            <p>Телефон: +7 (999) 123-45-67</p>
+        </div>
+        <div class="footer__column">
+            <h3 class="section-title">Адрес магазина</h3>
+            <p>г. Вологда ул. Ильюшина 8</p>
+        </div>
+        <div class="footer__column">
+            <h3 class="section-title">Время работы</h3>
+            <p>пн-пт: 8:00 - 22:00</p>
+            <p>сб-вс: 9:00 - 21:00</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

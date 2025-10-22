@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/logo.png">
+    <title>Samsung 990 PRO 1TB</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header__inner">
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/logo.png" alt="е-боб logo" class="logo__image">
+            </a>
+        </div>
+        <nav class="nav">
+            <a href="index.html" class="nav__link">Главная</a>
+            <a href="catalog.html" class="nav__link">Каталог</a>
+            <a href="about.html" class="nav__link">О компании</a>
+        </nav>
+    </div>
+</header>
+
+<main class="main-content">
+    <div class="product-card">
+        <div class="product-card__image">
+            <img src="images/990pro.png" alt="Samsung 990 PRO 1TB">
+        </div>
+        
+        <div class="product-card__content">
+            <h1 class="product-card__title">Samsung 990 PRO 1TB</h1>
+            
+            <div class="product-card__prices">
+                <span class="price--new">11 540 ₽</span>
+            </div>
+            
+            <p class="product-card__description">
+                Флагманский SSD-накопитель Samsung 990 PRO 1TB устанавливает новые стандарты производительности для игровых 
+                систем и рабочих станций. Скорость последовательного чтения достигает 7450 МБ/с, а записи - 6900 МБ/с, что 
+                обеспечивает мгновенную загрузку операционной системы, приложений и игр. Накопитель использует интерфейс PCIe 4.0 
+                и форм-фактор M.2 2280, что делает его совместимым с большинством современных материнских плат. Технология 
+                V-NAND 7-го поколения и контроллер с новейшей архитектурой обеспечивают исключительную надежность и долговечность. 
+                Встроенный радиатор эффективно отводит тепло даже при длительных интенсивных нагрузках, поддерживая стабильную 
+                производительность. Технология TurboWrite 2.0 предоставляет большой динамический буфер SLC для поддержания 
+                высоких скоростей при работе с большими файлами. Накопитель идеально подходит для геймеров, профессионалов 
+                в области видеомонтажа и всех, кто ценит максимальную скорость отклика системы. Гарантия производителя составляет 
+                5 лет или 600 TBW (терабайт записи).
+            </p>
+            
+            <div class="order-info">
+                Для заказа введите номер телефона, мы свяжемся с Вами в течение суток
+            </div>
+            
+            <form class="order-form" action="mailto:artem.82145@gmail.com" method="post" enctype="text/plain">
+                <input type="hidden" name="product" value="Samsung 990 PRO 1TB">
+                
+                <div class="order-form__field">
+                    <input type="tel" name="phone" class="order-form__input" 
+                           placeholder="79991234567" required
+                           pattern="[0-9]{11}" title="Введите 11 цифр без пробелов и знаков">
+                </div>
+                
+                <button type="submit" class="product-card__button">Купить</button>
+            </form>
+
+            <div class="form-hint">
+                После нажатия кнопки откроется почтовый клиент для отправки заказа
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="footer__content">
+        <div class="footer__column">
+            <h3 class="section-title">Контакты</h3>
+            <p>Email: info@ebob.ru</p>
+            <p>Телефон: +7 (999) 123-45-67</p>
+        </div>
+        <div class="footer__column">
+            <h3 class="section-title">Адрес магазина</h3>
+            <p>г. Вологда ул. Ильюшина 8</p>
+        </div>
+        <div class="footer__column">
+            <h3 class="section-title">Время работы</h3>
+            <p>пн-пт: 8:00 - 22:00</p>
+            <p>сб-вс: 9:00 - 21:00</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
